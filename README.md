@@ -1,83 +1,65 @@
-<p align="center">
-  <a href="https://jcruzinha-commits.github.io/RetroCase-Studio/"><img src="docs/retrocase.png" width="235" alt="RetroCase Studio"></a>
-</p>
+# RetroCase Studio 1.1
 
-<h1 align="center">RetroCase Studio</h1>
-<p align="center"><strong>Da capa à estante.</strong></p>
-<p align="center">
-  <a href="https://jcruzinha-commits.github.io/RetroCase-Studio/"><strong>Abrir o RetroCase Studio</strong></a>
-  &nbsp; · &nbsp; <a href="#usar-offline">Usar offline</a>
-  &nbsp; · &nbsp; <a href="#exportar-em-png">Exportar em PNG</a>
-</p>
-<p align="center"><sub>Versão 1.0 &nbsp; · &nbsp; Português de Portugal &nbsp; · &nbsp; Sem instalação</sub></p>
+**Da capa à estante.**  
+Created by JCruzinha & Argus
 
-Já acabaste uma capa e ficaste na dúvida se o título ia ficar centrado na lombada? Quando comecei a fazer capas para a minha colecção, queria poder pegar na caixa, virá-la e vê-la ao lado das outras antes de gastar papel e tinta.
+Vê como fica uma capa na caixa, abre-a para conferir o cartucho e o manual, ou alinha até quatro jogos para comparar as lombadas. Funciona localmente num navegador, sem instalação ou ligação à Internet.
 
-O **RetroCase Studio** permite-te fazer isso no navegador. Carrega a tua arte, roda a caixa em 3D, abre-a para espreitar o interior e compara até **quatro caixas lado a lado**.
+![J-Cart com as duas entradas para comandos e o manual na caixa Codemasters](imagens/j-cart.png)
 
-## Três caixas, três capas de arranque
+## Experimentar em menos de um minuto
 
-| Game Gear | Mega Drive | Universal |
-| :---: | :---: | :---: |
-| [![Folha da Game Gear com aba, lombada, frente e interior](docs/game-gear.webp)](docs/game-gear.webp) | [![Capa Mega Drive com a grelha preta clássica](docs/mega-drive.webp)](docs/mega-drive.webp) | [![Capa Universal com o grafismo da Nintendo 64](docs/universal.webp)](docs/universal.webp) |
-| Caixa de cassete | Caixa rígida | Caixa para vários formatos de cartucho |
+1. Abre o ficheiro `index.html` no navegador e escolhe **MD**.
+2. Carrega em **Cartucho** e selecciona **Codemasters · J-Cart**. Arrasta o cartucho para observar as duas entradas para comandos e as ranhuras laterais.
+3. Em **Etiqueta**, carrega uma imagem ou escolhe **Usar a capa**. Ajusta o zoom e o enquadramento.
+4. Escolhe **Colocar e abrir** para ver o resultado na caixa. Para guardar apenas o cartucho, usa **↓ PNG** no próprio editor.
+5. No ecrã principal, escolhe **Exportar PNG** para guardar a vista actual ou reunir três perspectivas na mesma imagem.
 
-Selecciona uma imagem para veres a capa completa. Na aplicação, podes experimentar logo as três caixas sem carregar nenhum ficheiro.
+![Editor do cartucho com rotação e enquadramento da etiqueta](imagens/editor.png)
 
-## A tua primeira capa
+## As 22 opções de cartucho
 
-1. **Escolhe a caixa.** Selecciona Game Gear, Mega Drive ou Universal. Na Mega Drive podes escolher entre SEGA normal, Codemasters, EA Sports e Accolade. A Universal aceita cartuchos de Super Nintendo, NES, Nintendo 64, Mega Drive e Atari 2600.
-2. **Carrega a arte.** Usa **Carregar capas** e escolhe uma imagem PNG, JPG ou WebP. Se só tiveres a frente ou a lombada, selecciona o formato correspondente.
-3. **Confere as dobras.** Nas capas completas da Mega Drive e da Universal, abre **Dobras**. Ajusta os limites entre o verso, a lombada e a frente. Com o cursor seleccionado, usa as setas do teclado para avançar um píxel de cada vez. Carrega em **Aplicar**.
-4. **Prepara o interior.** Na Mega Drive e na Universal, abre **Interior** e escolhe **Etiqueta**, **Cartucho inteiro** ou **Manual**. Ajusta a imagem e selecciona **Colocar e abrir**.
-5. **Escolhe o ângulo** e usa **Exportar PNG** para guardar o resultado.
-
-> **Dica para a Game Gear** — Se usares o [molde de 2026 × 1261 píxeis](docs/game-gear.webp), mantém as margens e a ordem dos painéis. A aplicação separa automaticamente a aba traseira, a lombada, a frente e o interior.
-
-## Como ficam na estante?
-
-Para comparar os jogos de uma série, selecciona até quatro capas da mesma plataforma de uma só vez. Se já tiveres uma caixa no ecrã, usa **Colecção → + Adicionar** para juntar as restantes sem substituir a primeira.
-
-Em **Colecção**, ajusta a ordem e escolhe **Ver lombadas**. É uma boa altura para verificar se os logótipos ficam à mesma altura e se uma ilustração que atravessa várias caixas continua de uma lombada para a seguinte.
-
-## Controlos
-
-| Acção | Rato ou teclado |
+| Grupo | Modelos disponíveis |
 | --- | --- |
-| Rodar a caixa | Clicar e arrastar |
-| Aproximar ou afastar | Roda do rato ou teclas `+` e `-` |
-| Deslocar a imagem ampliada | `Shift` + arrastar |
-| Repor o zoom | Tecla `0` ou botão da percentagem |
-| Mudar de perspectiva | **Frente**, **Lombada**, **Trás** ou **Aberta** |
-| Inspeccionar uma caixa rígida | **Fecho**, **Capa inteira** ou **Só plástico** |
+| GG · Caixa de K7 | Game Gear SEGA e Game Gear Codemasters |
+| MD · Caixa normal | Mega Drive PAL / Genesis, Mega Drive japonesa, 32X PAL e Master System |
+| MD · Caixas de editoras | Electronic Arts, Accolade, Codemasters e Codemasters J-Cart |
+| Universal · Nintendo | SNES PAL, Super Famicom, SNES EUA, NES, Nintendo 64, Famicom Nintendo e Famicom Bandai |
+| Universal · Outros | Atari 2600, Atari 7800, Atari M Network, Philips Videopac e Mega Drive |
 
-## Exportar em PNG
+A conta inclui opções que partilham o mesmo molde. Por exemplo, a Mega Drive aparece tanto na sua caixa rígida como no estojo universal. A 32X PAL e a Mega Drive japonesa usam a caixa normal. Os dois cartuchos Codemasters da Mega Drive partilham a mesma caixa.
 
-| Opção | O que fica na imagem |
+## Ajustes por formato
+
+- **Game Gear** · Escolhe **Trás** para ver o cartucho na caixa de K7. A aba da direita cobre parte da etiqueta. Ajusta o recorte para que o título fique visível à esquerda.
+- **Famicom** · Escolhe **Universal** e abre **Cartucho**. Os modelos Nintendo e Bandai admitem cores predefinidas, selector de cor e código hexadecimal. **Cor original** repõe a cor de referência.
+- **Atari e Videopac** · Activa ou desactiva a esponja branca de apoio na parte inferior do estojo universal.
+- **Etiqueta de topo** · Os modelos compatíveis permitem escrever o título ou carregar uma segunda imagem. Se a etiqueta passar da frente para o topo, escolhe **Dobrar etiqueta** e indica a percentagem da faixa superior.
+- **Manual** · Nas caixas MD e Universal, abre novamente **Cartucho**, selecciona **Manual**, carrega a capa do livrete e confirma a colocação.
+
+| A cor da Famicom Bandai | O apoio do Videopac |
 | --- | --- |
-| **Vista actual** | A caixa com o ângulo e o zoom que escolheste. |
-| **3 perspectivas** | Frente, lombada e verso numa única imagem. |
-| **Lombadas unidas** | Apenas a arte das lombadas, sem plástico nem intervalos. Disponível quando tens pelo menos duas caixas visíveis com lombada. |
+| ![Selector de cor do cartucho Bandai](imagens/bandai.png) | ![Videopac com esponja branca](imagens/videopac.png) |
 
-## Usar offline
+![Game Gear com a etiqueta visível à esquerda da aba da K7](imagens/k7.png)
 
-1. Abre o ficheiro [index.html](./index.html) no GitHub e carrega em **Download raw file**.
-2. Guarda-o no computador com a extensão `.html`.
-3. Abre-o no navegador com um duplo clique.
+## Capas, colecção e exportação
 
-As capas de arranque, o ícone e o código estão incorporados no HTML. A pasta `docs` serve apenas para ilustrar esta página.
+**Carregar capas** aceita até quatro imagens. Se necessário, corrige o formato detectado e ajusta as **Dobras** da capa completa. O selector inferior muda o modelo de todas as caixas visíveis. Para alterar só um jogo, escolhe-o no editor **Cartucho**.
 
-As imagens que carregas são processadas no teu dispositivo. Guarda os originais e exporta as vistas que quiseres conservar antes de fechares ou recarregares a página.
+Arrasta para rodar. Usa a roda do rato ou dois dedos para ampliar. Com a imagem ampliada, mantém **Shift** premido e arrasta para deslocar a vista. A tecla **0** repõe o zoom. **Esc** fecha o painel aberto.
 
-## Encontraste um problema?
+| Saída | Resultado |
+| --- | --- |
+| Vista actual | A caixa ou a colecção com o ângulo e o zoom escolhidos |
+| 3 perspectivas | Frente, lombada e verso |
+| Lombadas unidas | A arte das lombadas contíguas, quando disponível |
+| ↓ PNG no editor | Cartucho de 2048 × 2048 píxeis com fundo transparente |
 
-[Abre uma questão no GitHub](https://github.com/jcruzinha-commits/RetroCase-Studio/issues). Indica o navegador, a plataforma, o modelo de caixa e os passos para reproduzir o problema. Se for uma questão de alinhamento, inclui as dimensões da capa e, se puderes, uma captura de ecrã.
+O modo **Cartucho inteiro** coloca uma fotografia frontal na caixa. Para a rodar em 3D com laterais e topo, usa **Etiqueta** sobre um dos moldes. As formas e os relevos são aproximações visuais. Os versos são simplificados. Este editor serve para pré-visualização e não fornece medidas para fabrico.
 
----
+As imagens são processadas no teu dispositivo. A sessão mantém as escolhas de cada grupo enquanto a página estiver aberta. Exporta os resultados antes de recarregar ou fechar o separador.
 
-<p align="center">
-  <strong>De coleccionadores para coleccionadores.</strong><br>
-  Conceito, design e recursos gráficos originais · <a href="https://github.com/jcruzinha-commits">JCruzinha</a><br>
-  Programação · Argus (ChatGPT)<br><br>
-  <em>Created by JCruzinha &amp; Argus</em> &nbsp; · &nbsp; 2026
-</p>
+## Ficheiros do projecto
+
+O ficheiro `index.html` contém o código, os estilos e os recursos da aplicação. Pode ser usado isoladamente ou colocado na raiz de um alojamento estático. A pasta `imagens` contém apenas as capturas deste guia. Não há dependências a instalar.
