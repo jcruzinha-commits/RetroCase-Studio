@@ -1,65 +1,90 @@
-# RetroCase Studio 1.1
+# RetroCase Studio 1.2
 
 **Da capa à estante.**  
 Created by JCruzinha & Argus
 
-Vê como fica uma capa na caixa, abre-a para conferir o cartucho e o manual, ou alinha até quatro jogos para comparar as lombadas. Funciona localmente num navegador, sem instalação ou ligação à Internet.
+Pré-visualiza as tuas capas, estojos, discos, cassetes e cartuchos em 3D. Abre as caixas para conferir o interior e reúne até quatro títulos na mesma imagem. Funciona localmente num navegador, sem instalação nem ligação à Internet.
 
-![J-Cart com as duas entradas para comandos e o manual na caixa Codemasters](imagens/j-cart.png)
+![Caixa de CD grossa com um disco em cada metade](imagens/fatbox.png)
 
-## Experimentar em menos de um minuto
+## Começar
 
-1. Abre o ficheiro `index.html` no navegador e escolhe **MD**.
-2. Carrega em **Cartucho** e selecciona **Codemasters · J-Cart**. Arrasta o cartucho para observar as duas entradas para comandos e as ranhuras laterais.
-3. Em **Etiqueta**, carrega uma imagem ou escolhe **Usar a capa**. Ajusta o zoom e o enquadramento.
-4. Escolhe **Colocar e abrir** para ver o resultado na caixa. Para guardar apenas o cartucho, usa **↓ PNG** no próprio editor.
-5. No ecrã principal, escolhe **Exportar PNG** para guardar a vista actual ou reunir três perspectivas na mesma imagem.
+1. Abre o ficheiro `index.html` no navegador.
+2. Escolhe o tipo de caixa no menu superior.
+3. Carrega uma capa completa ou apenas a frente, o verso ou a lombada. Se necessário, ajusta as **Dobras**.
+4. Abre **Interiores** para personalizares os cartuchos, manuais, discos, cassetes VHS e capas interiores. Nas caixas K7, o botão é **Cartucho** ou **Cassete**. Aplica as alterações à caixa.
+5. Arrasta para rodar e usa a roda do rato ou dois dedos para ampliar. Escolhe **Exportar PNG** para guardar o resultado.
 
-![Editor do cartucho com rotação e enquadramento da etiqueta](imagens/editor.png)
+## Tipos de caixa
 
-## As 22 opções de cartucho
-
-| Grupo | Modelos disponíveis |
+| Caixa | Conteúdo |
 | --- | --- |
-| GG · Caixa de K7 | Game Gear SEGA e Game Gear Codemasters |
-| MD · Caixa normal | Mega Drive PAL / Genesis, Mega Drive japonesa, 32X PAL e Master System |
-| MD · Caixas de editoras | Electronic Arts, Accolade, Codemasters e Codemasters J-Cart |
-| Universal · Nintendo | SNES PAL, Super Famicom, SNES EUA, NES, Nintendo 64, Famicom Nintendo e Famicom Bandai |
-| Universal · Outros | Atari 2600, Atari 7800, Atari M Network, Philips Videopac e Mega Drive |
+| Cassette Case (K7) | Cassete áudio, Game Gear SEGA e Game Gear Codemasters |
+| Mega Drive Case | Mega Drive PAL / Genesis, Mega Drive japonesa, Master System, 32X PAL, EA, Accolade, Codemasters e J-Cart |
+| Universal Game Case | SNES PAL, Super Famicom, SNES EUA, NES, N64, Famicom Nintendo e Bandai, Atari 2600, Atari 7800, M Network, Philips Videopac e Mega Drive |
+| DVD Case | Disco de 120 mm, caixa convencional de 14 mm |
+| CD Case | Disco de 120 mm, caixa Jewel Case |
+| Double CD Case | Dois discos e tabuleiro articulado |
+| Double CD Case · Fatbox | Caixa grossa com dois encaixes, duas lombadas e duas metades que abrem separadamente |
+| VHS Case | Cassete VHS numa caixa rígida |
 
-A conta inclui opções que partilham o mesmo molde. Por exemplo, a Mega Drive aparece tanto na sua caixa rígida como no estojo universal. A 32X PAL e a Mega Drive japonesa usam a caixa normal. Os dois cartuchos Codemasters da Mega Drive partilham a mesma caixa.
+## Cassetes
 
-## Ajustes por formato
+Na caixa de K7, escolhe **Cassete áudio** no selector inferior. Podes importar uma imagem diferente para cada lado, definir a cor da cassete e exportar as etiquetas. A K7 é colocada de modo a manter o título visível à esquerda da aba.
 
-- **Game Gear** · Escolhe **Trás** para ver o cartucho na caixa de K7. A aba da direita cobre parte da etiqueta. Ajusta o recorte para que o título fique visível à esquerda.
-- **Famicom** · Escolhe **Universal** e abre **Cartucho**. Os modelos Nintendo e Bandai admitem cores predefinidas, selector de cor e código hexadecimal. **Cor original** repõe a cor de referência.
-- **Atari e Videopac** · Activa ou desactiva a esponja branca de apoio na parte inferior do estojo universal.
-- **Etiqueta de topo** · Os modelos compatíveis permitem escrever o título ou carregar uma segunda imagem. Se a etiqueta passar da frente para o topo, escolhe **Dobrar etiqueta** e indica a percentagem da faixa superior.
-- **Manual** · Nas caixas MD e Universal, abre novamente **Cartucho**, selecciona **Manual**, carrega a capa do livrete e confirma a colocação.
+Na VHS, o editor permite personalizar a etiqueta frontal e a da lombada. A capa exterior é independente das etiquetas da cassete.
 
-| A cor da Famicom Bandai | O apoio do Videopac |
+| Cassete áudio | Cassete VHS |
 | --- | --- |
-| ![Selector de cor do cartucho Bandai](imagens/bandai.png) | ![Videopac com esponja branca](imagens/videopac.png) |
+| ![Editor do lado A da K7](imagens/audio.png) | ![Editor da cassete VHS](imagens/vhs.png) |
 
-![Game Gear com a etiqueta visível à esquerda da aba da K7](imagens/k7.png)
+## CD, DVD e Fatbox
 
-## Capas, colecção e exportação
+Para cada disco, carrega uma imagem, enquadra-a e guarda-a. O programa faz o recorte circular com a abertura central. Em **Interiores**, a caixa permite escolher uma cor de plástico ou activar **Transparente**, e carregar individualmente a frente, o verso, a lombada e o manual / folheto. Se usares uma imagem para a capa completa, a ordem é verso, lombada e frente.
 
-**Carregar capas** aceita até quatro imagens. Se necessário, corrige o formato detectado e ajusta as **Dobras** da capa completa. O selector inferior muda o modelo de todas as caixas visíveis. Para alterar só um jogo, escolhe-o no editor **Cartucho**.
+Na caixa grossa, podes ainda carregar a **Lombada 2** e o **Folheto 2**. Para uma capa completa da Fatbox, a zona entre o verso e a frente deve conter as duas lombadas com o espaço central. Se carregares apenas uma lombada no editor, essa imagem será aplicada nos dois lados até escolheres uma segunda. A opção **Deixar este encaixe vazio** permite usar a caixa dupla com um só disco.
 
-Arrasta para rodar. Usa a roda do rato ou dois dedos para ampliar. Com a imagem ampliada, mantém **Shift** premido e arrasta para deslocar a vista. A tecla **0** repõe o zoom. **Esc** fecha o painel aberto.
+![Duas lombadas da Fatbox com a faixa central preta](imagens/fatbox-lombadas.png)
 
-| Saída | Resultado |
+![DVD com disco e folheto](imagens/dvd.png)
+
+## Caixas transparentes e capas interiores
+
+Nas caixas DVD, CD, CD duplo (incluindo Fatbox) e VHS, abre **Interiores** e activa **Transparente** na secção **Plástico da caixa**. Também os apoios, incluindo o suporte dos discos, ficam transparentes.
+
+Em **Capa interior**, carrega a imagem completa na ordem **esquerda, lombada, direita**, ou escolhe separadamente as três zonas. A Fatbox aceita ainda uma segunda capa interior completa para a outra metade. O manual / folheto continua a ser uma imagem independente.
+
+![CD transparente com a capa interior visível por baixo do suporte do disco](imagens/cd-transparente.jpg)
+
+Selecciona **Aplicar à caixa** para veres o resultado. Retira o disco ou a cassete se quiseres ver toda a capa interior. Ao escolher uma cor opaca, as capas interiores ficam guardadas e voltam a aparecer quando activares a transparência.
+
+## Cartuchos de jogos
+
+Os modelos da versão 1.1 continuam disponíveis.
+
+- A Mega Drive japonesa, a 32X PAL e a Master System usam o molde normal de Mega Drive. Os cartuchos Codemasters e J-Cart usam a mesma caixa.
+- Nas caixas de K7 com cartuchos Game Gear, o título deve ficar na zona visível à esquerda da aba.
+- A Famicom Nintendo e a Famicom Bandai permitem escolher a cor do plástico.
+- O apoio em esponja branca dos modelos Atari e Videopac pode ser activado ou retirado.
+- Nos modelos compatíveis, usa a etiqueta de topo ou dobra parte da etiqueta frontal sobre o topo.
+- Para as caixas de Mega Drive e Universal, abre **Interiores** e selecciona **Manual** para carregar ou substituir o manual.
+
+## Exportação e funcionamento
+
+| Opção | Resultado |
 | --- | --- |
-| Vista actual | A caixa ou a colecção com o ângulo e o zoom escolhidos |
+| Vista actual | Caixa ou colecção com o ângulo e zoom escolhidos |
 | 3 perspectivas | Frente, lombada e verso |
-| Lombadas unidas | A arte das lombadas contíguas, quando disponível |
-| ↓ PNG no editor | Cartucho de 2048 × 2048 píxeis com fundo transparente |
+| Lombadas unidas | Arte das lombadas contíguas (quando disponível) |
+| ↓ PNG no editor | Cartucho, cassete ou disco em 2048 × 2048 px com fundo transparente |
+| Etiqueta PNG | Etiqueta seleccionada da cassete ou impressão circular do disco |
 
-O modo **Cartucho inteiro** coloca uma fotografia frontal na caixa. Para a rodar em 3D com laterais e topo, usa **Etiqueta** sobre um dos moldes. As formas e os relevos são aproximações visuais. Os versos são simplificados. Este editor serve para pré-visualização e não fornece medidas para fabrico.
+Usa **Shift** e arrasta para deslocar a imagem quando está ampliada. A tecla **0** repõe o zoom. **Esc** fecha o painel aberto.
 
-As imagens são processadas no teu dispositivo. A sessão mantém as escolhas de cada grupo enquanto a página estiver aberta. Exporta os resultados antes de recarregar ou fechar o separador.
+As imagens são processadas no teu dispositivo. Cada tipo de caixa mantém a sua colecção durante a sessão. Exporta os resultados antes de recarregar ou fechar o separador.
+
+Os moldes são aproximações visuais baseadas em caixas e cassetes reais. As proporções das etiquetas servem para a pré-visualização. Para imprimir ou fabricar uma peça, mede sempre o suporte físico.
 
 ## Ficheiros do projecto
 
-O ficheiro `index.html` contém o código, os estilos e os recursos da aplicação. Pode ser usado isoladamente ou colocado na raiz de um alojamento estático. A pasta `imagens` contém apenas as capturas deste guia. Não há dependências a instalar.
+O ficheiro `index.html` contém os recursos e o código da aplicação. Funciona isoladamente ou na raiz de um alojamento estático como GitHub Pages. A pasta `imagens` contém apenas capturas deste guia. Não há dependências a instalar. O ficheiro ROADMAP.md regista as melhorias previstas para versões futuras.
