@@ -1,4 +1,4 @@
-# RetroCase Studio 1.2
+# RetroCase Studio v1.2 — The Media Expansion Update
 
 **Da capa à estante.**  
 Created by JCruzinha & Argus
